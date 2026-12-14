@@ -48,6 +48,16 @@
   .note { color: var(--muted); font-size: .92rem; }
   .sc { font-variant: small-caps; letter-spacing: .02em; }
 
+  /* About: text beside the profile photo */
+  .about-grid { display: grid; grid-template-columns: 1fr 210px; gap: 2rem; align-items: start; }
+  .profile { margin: .3rem 0 0; }
+  .profile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; border: 1px solid var(--rule); background: var(--rule); }
+  .profile figcaption { font-style: italic; font-size: .85rem; }
+  @media (max-width: 620px) {
+    .about-grid { grid-template-columns: 1fr; gap: .5rem; }
+    .profile { max-width: 260px; }
+  }
+
   /* Photo banner: fades into the page background at the bottom */
   .hero {
     position: relative; min-height: 70vh; max-height: 760px;
@@ -89,8 +99,16 @@
 
 <section id="about">
   <h2>About</h2>
+  <div class="about-grid">
+  <div>
   <p class="lead">How do the physical and chemical conditions in protoplanetary disks set the composition of the planets that form in them?</p>
   <p>I study this question using high-contrast, high-resolution spectroscopy (R&nbsp;≳&nbsp;10<sup>4</sup>) of young, directly imaged planets and protoplanets. Their atmospheres still carry the imprint of their birth environment. Tracers such as C/O, metallicity and <sup>12</sup>C/<sup>13</sup>C record where a giant planet accreted its material. I work mostly with VLT/CRIRES+ and am preparing for what ELT/ANDES will impress us on protoplanets.</p>
+  </div>
+  <figure class="profile">
+    <img src="assets/profile.jpg" alt="Jiacheng Peng smiling in a climbing helmet and harness on a rocky ridge, with a glacier and snowy peaks behind." width="640" height="800">
+    <figcaption>While, I am probably in mountains if you don't find me in office</figcaption>
+  </figure>
+  </div>
 </section>
 
 <section id="research">
@@ -105,7 +123,7 @@
   <p>Paper under revision at A&amp;A · <a href="https://github.com/RichardPeng0624/CRIRES_Exo_Simulator">code on GitHub</a></p>
 
   <div class="project"><img src="assets/logos/dhtaub_logo.png" alt="DH Tau B logo"><h3>DH&nbsp;Tau&nbsp;B: an accreting planetary-mass companion</h3></div>
-  <p>In Leiden I analysed CRIRES+ spectra of DH&nbsp;Tau&nbsp;B from the ESO SupJup Survey. DH&nbsp;Tau&nbsp;B is a ~0.7&nbsp;Myr-old, accreting planetary-mass companion that likely has a circumplanetary disk. Our Bayesian atmospheric retrieval constrains the abundances, C/O and <sup>12</sup>C/<sup>13</sup>C of both the companion and its host star. I also contributed to the SupJup carbon-isotope study of the young CD&nbsp;−35&nbsp;2722 binary.</p>
+  <p>In Leiden I analysed CRIRES+ spectra of DH&nbsp;Tau&nbsp;B from the ESO SupJup Survey. DH&nbsp;Tau&nbsp;B is a ~0.7&nbsp;Myr-old, accreting planetary-mass companion that likely has a circumplanetary disk. Our Bayesian atmospheric retrieval constrains the abundances, C/O and <sup>12</sup>C/<sup>13</sup>C of both the companion and its host star.</p>
   <p>First-author paper in preparation · <a href="https://github.com/RichardPeng0624/Recipe_DH_Tau_B">code on GitHub</a></p>
 
   <div class="project"><img src="assets/logos/wispit2_logo.png" alt="WISPIT 2 logo: a tilted multi-ringed disk with planet b in a gap, targeted by a red wedge along a spectrograph slit"><h3>WISPIT&nbsp;2&nbsp;b: formation tracers in a planet still forming</h3></div>
