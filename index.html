@@ -47,11 +47,30 @@
   ul.list li { margin: 0 0 .9rem; padding-left: 1rem; border-left: 2px solid var(--rule); }
   .note { color: var(--muted); font-size: .92rem; }
   .sc { font-variant: small-caps; letter-spacing: .02em; }
+
+  /* Photo banner: fades into the page background at the bottom */
+  .hero {
+    position: relative; min-height: 70vh; max-height: 760px;
+    background: #1b2233 url("assets/hero_eclipse.jpg") center 38% / cover no-repeat;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0 0 -2px 0; pointer-events: none;
+    background: linear-gradient(to bottom,
+      rgba(8, 12, 28, .35) 0%, rgba(8, 12, 28, 0) 30%,
+      transparent 55%, var(--bg) 92%, var(--bg) 100%);
+  }
+  .hero header { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 3.5rem 1.5rem 0; }
+  .hero h1 { color: #fff; font-size: 2.5rem; text-shadow: 0 1px 12px rgba(0, 0, 0, .45); }
+  .hero .meta { color: rgba(255, 255, 255, .88); text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+  .hero nav a { color: #fff; text-decoration-color: rgba(255, 255, 255, .5); text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+  .hero + main { margin-top: -6rem; position: relative; padding-top: 0; }
+  @media (max-width: 520px) { .hero { min-height: 60vh; } .hero h1 { font-size: 2rem; } }
 </style>
 </head>
 <body>
-<main>
 
+<!-- Banner photo: total solar eclipse above a hillside village at dusk (photo: Jiacheng Peng) -->
+<div class="hero">
 <header>
   <h1>Jiacheng Peng</h1>
   <p class="meta">PhD candidate in Astrophysics · University of Bologna &amp; INAF–Arcetri</p>
@@ -64,6 +83,9 @@
     <a href="https://www.instagram.com/jic_photography99/">Photography</a>
   </nav>
 </header>
+</div>
+
+<main>
 
 <section id="about">
   <h2>About</h2>
