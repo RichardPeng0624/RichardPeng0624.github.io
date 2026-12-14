@@ -23,7 +23,7 @@
     font: 17px/1.65 "Charter", "Bitstream Charter", "Iowan Old Style", Georgia, serif;
   }
   main { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
-  h1, h2, h3, nav, .meta, footer { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  h1, h2, h3, nav, .meta { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
   h1 { font-size: 2.1rem; margin: 0 0 .25rem; color: var(--accent); letter-spacing: -.01em; }
   .meta { color: var(--muted); font-size: .95rem; margin: 0 0 1rem; }
   nav { font-size: .92rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
@@ -39,11 +39,13 @@
   figure { margin: 1.5rem 0; }
   figure img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
   figcaption { font-size: .88rem; color: var(--muted); margin-top: .5rem; line-height: 1.5; }
+  .project { display: flex; align-items: center; gap: 1rem; margin: 2.2rem 0 .5rem; }
+  .project img { width: 84px; height: 84px; flex: none; object-fit: contain; background: #fff; border-radius: 10px; padding: 3px; border: 1px solid var(--rule); }
+  .project h3 { margin: 0; }
   ul.list { list-style: none; padding: 0; margin: 0; }
   ul.list li { margin: 0 0 .9rem; padding-left: 1rem; border-left: 2px solid var(--rule); }
   .note { color: var(--muted); font-size: .92rem; }
   .sc { font-variant: small-caps; letter-spacing: .02em; }
-  footer { color: var(--muted); font-size: .85rem; margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 </style>
 </head>
 <body>
@@ -58,6 +60,7 @@
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
     <a href="#talks">Talks</a>
+    <a href="https://www.instagram.com/jic_photography99/">Photography</a>
   </nav>
 </header>
 
@@ -71,7 +74,7 @@
 <section id="research">
   <h2>Research</h2>
 
-  <h3><span class="sc">ExoCRIRES</span>: how close can high-contrast spectroscopy reach?</h3>
+  <div class="project"><img src="assets/logos/exocrires_logo.png" alt="ExoCRIRES logo"><h3><span class="sc">ExoCRIRES</span>: how close can high-contrast spectroscopy reach?</h3></div>
   <p>I developed <span class="sc">ExoCRIRES</span>, an end-to-end pipeline that simulates CRIRES+ observations of directly imaged planets with the ESO Exposure Time Calculator. It analyses the simulated data with cross-correlation and a likelihood framework, and it now includes a retrieval module. I validated it against real observations of β&nbsp;Pic&nbsp;b. I then ran a K-band mock survey of young, self-luminous planets at separations of about 0.2–1″, a regime that is still largely unexplored. The survey shows that planets down to 5&nbsp;M<sub>Jup</sub> at 0.18″ are within reach of CRIRES+.</p>
   <figure>
     <img src="assets/exocrires_workflow.jpg" alt="ExoCRIRES workflow: simulated slit on WISPIT 1b, nodded 2D spectrum, extracted planet spectrum, CO and H2O cross-correlation detections, and retrieved versus injected pressure–temperature profile." loading="lazy">
@@ -79,11 +82,11 @@
   </figure>
   <p>Paper under revision at A&amp;A · <a href="https://github.com/RichardPeng0624/CRIRES_Exo_Simulator">code on GitHub</a></p>
 
-  <h3>DH&nbsp;Tau&nbsp;B: an accreting planetary-mass companion</h3>
+  <div class="project"><img src="assets/logos/dhtaub_logo.png" alt="DH Tau B logo"><h3>DH&nbsp;Tau&nbsp;B: an accreting planetary-mass companion</h3></div>
   <p>In Leiden I analysed CRIRES+ spectra of DH&nbsp;Tau&nbsp;B from the ESO SupJup Survey. DH&nbsp;Tau&nbsp;B is a ~0.7&nbsp;Myr-old, accreting planetary-mass companion that likely has a circumplanetary disk. Our Bayesian atmospheric retrieval constrains the abundances, C/O and <sup>12</sup>C/<sup>13</sup>C of both the companion and its host star. I also contributed to the SupJup carbon-isotope study of the young CD&nbsp;−35&nbsp;2722 binary.</p>
   <p>First-author paper in preparation · <a href="https://github.com/RichardPeng0624/Recipe_DH_Tau_B">code on GitHub</a></p>
 
-  <h3>WISPIT&nbsp;2&nbsp;b: formation tracers in a planet still forming</h3>
+  <div class="project"><img src="assets/logos/wispit2_logo.png" alt="WISPIT 2 logo: a tilted multi-ringed disk with planet b in a gap, targeted by a red wedge along a spectrograph slit"><h3>WISPIT&nbsp;2&nbsp;b: formation tracers in a planet still forming</h3></div>
   <p>WISPIT&nbsp;2 is a rare system: a young, solar-mass star with two confirmed protoplanets. WISPIT&nbsp;2&nbsp;b (~4.9&nbsp;M<sub>Jup</sub>) sits in a gap of a multi-ringed disk. I used <span class="sc">ExoCRIRES</span> simulations to design an observing programme, and I was awarded 13.8&nbsp;h of CRIRES+ time as PI (ESO P117, 117.2AMJ.001). The observations are nearly complete. I will search the spectra for H<sub>2</sub>O, CO and other species and retrieve the planet's abundances and C/O jointly with the host star. I will then compare the results with the star, with wide companions from the SupJup Survey, and with the disk as mapped by ALMA.</p>
 
   <h3>Next: from <span class="sc">ExoCRIRES</span> to <span class="sc">ExoELT</span></h3>
@@ -98,22 +101,17 @@
     <li>Ji, C., Snellen, I., de Regt, S., et al. (incl. <strong>Peng, J.</strong>) — <em>A CRIRES+ benchmark for carbon isotope measurements in the young CD −35 2722 binary.</em> Submitted to A&amp;A.</li>
     <li>Guo, H., <strong>Peng, J.</strong>, et al. 2020 — <em>High-redshift Extreme Variability Quasars from Sloan Digital Sky Survey Multiepoch Spectroscopy.</em> ApJ, 905, 52. <a href="https://doi.org/10.3847/1538-4357/abc2ce">DOI</a></li>
   </ul>
-  <p class="note">Observing time: ESO 117.2AMJ.001, 13.8 h with CRIRES+, <em>Unveiling the Atmosphere of a Forming Giant Planet: CRIRES+ Observations of WISPIT 2b</em> (PI).</p>
 </section>
 
 <section id="talks">
   <h2>Selected talks</h2>
   <ul class="list">
-    <li><strong>IAC SUBSTELLAR group seminar</strong>, La Laguna, Dec 2025 — <em>Unveiling the atmosphere of protoplanets: CRIRES+ as a pathfinder of ELT instruments</em></li>
     <li><strong>ExoELT</strong>, Munich, Nov 2025 — <em>Exploring protoplanets with high-resolution spectroscopy: benchmarks from synthetic observations</em> · <a href="https://zenodo.org/records/19686466">slides</a></li>
     <li><strong>ExoItaly</strong>, Rome, Feb 2025 — <em>Unveiling protoplanets' atmospheres with high-resolution spectroscopy</em></li>
     <li><strong>Two HoRSEs</strong>, Berlin, Jul 2024 — <em>Unveiling protoplanets' atmospheres with high-resolution spectroscopy</em> · <a href="https://www.youtube.com/@TwoHoRSEsBerlin">recording</a></li>
   </ul>
 </section>
 
-<footer>
-  Education: PhD, University of Bologna (2023–2027, expected) · MSc Astrophysics &amp; Cosmology, University of Bologna (2023), including an exchange at Geneva Observatory · BSc, Hebei Normal University (2021).
-</footer>
 
 </main>
 </body>
