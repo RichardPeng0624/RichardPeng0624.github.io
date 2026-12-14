@@ -44,7 +44,7 @@ def ring(r, sw, extra=""):
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
   <rect width="600" height="600" fill="{CRM}"/>
   <!-- spectrum through planet b -->
-  <polyline points="{spec_pts}" fill="none" stroke="{BLK}" stroke-width="7.5" stroke-linejoin="round"/>
+  <polyline points="{spec_pts}" fill="none" stroke="{OCH}" stroke-width="7.5" stroke-linejoin="round"/>
   <!-- multi-ringed disk -->
   <g transform="translate({cx},{cy}) rotate({tilt})">
     {ring(262, 30)}
@@ -52,16 +52,15 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="6
     {ring(150, 22)}
     {ring(98, 5, 'stroke-dasharray="14 9"')}
   </g>
-  <!-- red wedge pointing at b -->
-  <polygon points="{pts}" fill="{RED}"/>
   <!-- star -->
   <circle cx="{cx}" cy="{cy}" r="42" fill="{RED}"/>
   <circle cx="{cx}" cy="{cy}" r="42" fill="none" stroke="{BLK}" stroke-width="5"/>
   <!-- planet c -->
   <circle cx="{ccx:.1f}" cy="{ccy:.1f}" r="11" fill="{BLK}"/>
   <!-- planet b -->
+  <circle cx="{bx:.1f}" cy="{by:.1f}" r="31" fill="{CRM}"/>
   <circle cx="{bx:.1f}" cy="{by:.1f}" r="27" fill="none" stroke="{OCH}" stroke-width="8"/>
-  <circle cx="{bx:.1f}" cy="{by:.1f}" r="17" fill="{RED}"/>
+  <circle cx="{bx:.1f}" cy="{by:.1f}" r="17" fill="{OCH}"/>
   <!-- wordmark -->
   <g transform="translate(0,505) skewX(-12)">
     <rect x="40" y="-58" width="414" height="96" fill="{BLK}"/>
